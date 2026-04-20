@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE bookstore SYSTEM "bookstore.dtd">
+<!--<bookstore xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:noNamespaceSchemaLocation="bookstore.xsd">
+ 
+ -->
+<bookstore>
+
+    <book category="fiction">
+        <title>Harry Potter and the Philosopher's Stone</title>
+        <author>J.K. Rowling</author>
+        <price>29.99</price>
+    </book>
+
+    <book category="programming">
+        <title>Learning XML</title>
+        <author>Erik T. Ray</author>
+        <price>39.95</price>
+    </book>
+
+    <book category="science">
+        <title>A Brief History of Time</title>
+        <author>Stephen Hawking</author>
+        <price>25.50</price>
+    </book>
+
+</bookstore>

@@ -1,0 +1,2 @@
+compile:javac -cp ".;.\ojdbc11.jar" dao\UserDAO.java db\DatabaseConnection.java model\User.java Main.java
+run:java -cp ".;.\ojdbc11.jar" Main
